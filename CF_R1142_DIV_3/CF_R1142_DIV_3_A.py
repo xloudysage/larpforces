@@ -14,3 +14,5 @@ def solve():
 t = int(input())
 for u in range(t):
     solve()
+
+
